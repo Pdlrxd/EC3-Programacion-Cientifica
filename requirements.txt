@@ -1,0 +1,3 @@
+selenium
+sqlmodel
+webdriver-manager
